@@ -5,5 +5,5 @@ Bem vindos a MonkeyTech - Site Wiki =D
 * Divisão de Tarefas
 * [Modelos Utilizados](https://github.com/Monkeytechs/MonkeyTech-Site/wiki/Modelos-Utilizados)
 * Andamento do Projeto
-* [https://github.com/Monkeytechs/MonkeyTech-Site/wiki/Links-%C3%BAteis](Links Úteis)
+* [Links Úteis](https://github.com/Monkeytechs/MonkeyTech-Site/wiki/Links-%C3%BAteis)
 
